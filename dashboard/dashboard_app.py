@@ -2,12 +2,16 @@
 """Five-tab Streamlit dashboard for stock data, indicators and ML outputs."""
 
 import json
+import sys
 from pathlib import Path
 
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT_DIR))
 
 from config.config import (
     DEFAULT_TICKERS,
