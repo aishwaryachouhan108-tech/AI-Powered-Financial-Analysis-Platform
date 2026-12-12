@@ -5,7 +5,6 @@ venv/
 .pytest_cache/
 .ipynb_checkpoints/
 data/stock_data/*.csv
-data/processed_stocks.parquet
-data/financial_data.db
 # models/*
 !models/.gitkeep
+
